@@ -1,4 +1,4 @@
-package com.example.philliplacknertutorial.features
+package com.example.philliplacknertutorial.ui.features
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background

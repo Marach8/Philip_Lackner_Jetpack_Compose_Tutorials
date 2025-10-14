@@ -1,4 +1,4 @@
-package com.example.philliplacknertutorial.features
+package com.example.philliplacknertutorial.ui.features
 
 import android.util.Log
 import androidx.compose.foundation.layout.Arrangement
